@@ -28,7 +28,11 @@ superseded_by: ""
 - Social factors "get under the skin" through multisystem biology; allostatic load was an early way to measure this ([[crimmins2020social]], p. 2).
 
 ## Evidence
-- Social variables explained 1.8–6.1 times more outcome variance than biological aging measures → [[social-hallmarks-of-aging--age-related-health-outcomes--crimmins2020social]].
+- Social variables explained 1.8–6.1 times more outcome variance than biological aging measures ([[crimmins2020social]], p. 7) → [[social-hallmarks-of-aging--age-related-health-outcomes--crimmins2020social]].
+
+> [!uncertain] Range check (lint 2026-11-29)
+> The source gives 1.8× for mortality, "36 % greater" (1.36×) for multimorbidity, 4.7× for cognitive and 6.1× for physical functioning ([[crimmins2020social]], p. 7). The range on the line above omits the multimorbidity value; read it as 1.36–6.1×.
+
 - Neighborhood extension: the original Social Hallmarks "left out the broader socioeconomic context"; census-tract social vulnerability was associated with +0.23 years phenotypic age acceleration per decile in NYC older adults ([[knobel2025social]], p. 241, 243) → [[social-vulnerability--phenotypic-age-acceleration--knobel2025social]].
 
 ## Pablo's framing

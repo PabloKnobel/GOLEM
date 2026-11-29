@@ -39,4 +39,4 @@ superseded_by: ""
 - See [[perceived-green-space-access--obesity--knobel2021associations]] and [[ndvi]].
 
 ## See also
-- [[ndvi]] · [[cardiometabolic-health]]
+- [[ndvi]] · [[cardiometabolic-health]] · [[tree-canopy-cover]]

@@ -29,7 +29,7 @@ superseded_by: ""
 
 ## Evidence
 - Environmental influences on aging, beyond smoking and obesity, "remain poorly understood" ([[kennedy2014geroscience]], p. 712).
-- In HRS data, measured biological aging markers explained 6–10% of variance in aging outcomes → [[biological-aging-measures--age-related-health-outcomes--crimmins2020social]]; social factors explained more → [[social-hallmarks-of-aging--age-related-health-outcomes--crimmins2020social]].
+- In HRS data, measured biological aging markers explained 6–10% of variance in aging outcomes ([[crimmins2020social]], p. 7) → [[biological-aging-measures--age-related-health-outcomes--crimmins2020social]]; social factors explained more → [[social-hallmarks-of-aging--age-related-health-outcomes--crimmins2020social]].
 - Neighborhood social vulnerability was linked to faster biological aging measured as [[phenotypic-age]] acceleration in an EHR cohort; authors frame biological aging as modifiable and targetable by policy ([[knobel2025social]], p. 243, 246–247).
 
 ## Pablo's framing

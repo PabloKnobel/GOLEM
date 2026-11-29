@@ -28,7 +28,7 @@ superseded_by: ""
 - EHR-based indices also reflect how often patients use care, a source of bias ([[knobel2026residential]], p. 11).
 
 ## Evidence
-- Residential bird biodiversity → lower deficit count → [[bird-biodiversity--frailty-index--knobel2026residential]].
+- Residential bird biodiversity → lower deficit count ([[knobel2026residential]], p. 8) → [[bird-biodiversity--frailty-index--knobel2026residential]].
 
 ## Pablo's framing
 - [[2026-preprint-bird-biodiversity-frailty]] treats VA-FI deficit accumulation as a continuous clinical measure of physical aging.

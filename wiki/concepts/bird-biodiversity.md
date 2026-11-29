@@ -29,8 +29,8 @@ superseded_by: ""
 - Species richness and abundance, and species and land cover diversity, were proposed as expanded greenspace metrics adapted from urban ecosystem service studies ([[markevych2017exploring]], p. 309).
 
 ## Evidence
-- Higher residential bird Shannon diversity was associated with lower frailty severity in older adults: −1.4% expected deficit count per IQR (95% CI −2.1 to −0.8) → [[bird-biodiversity--frailty-index--knobel2026residential]].
-- The association was strongest at ages 65–74 → [[bird-biodiversity--frailty-index--knobel2026residential-by-age]].
+- Higher residential bird Shannon diversity was associated with lower frailty severity in older adults: −1.4% expected deficit count per IQR (95% CI −2.1 to −0.8) ([[knobel2026residential]], p. 8) → [[bird-biodiversity--frailty-index--knobel2026residential]].
+- The association was strongest at ages 65–74 ([[knobel2026residential]], p. 8–9) → [[bird-biodiversity--frailty-index--knobel2026residential-by-age]].
 - Studies cited by [[knobel2026residential]] (p. 2, 9) link bird richness or diversity to life expectancy, life satisfaction and self-rated mental health (Chen 2023; Methorst 2021; Buxton 2024). Secondhand; not yet in the vault.
 - Distinct from the "biodiversity hypothesis" of microbiota and immune function ([[nieuwenhuijsen2017fifty]], p. 67).
 - Animal biodiversity was included in only 3 of 15 multi-dimensional green space quality audit tools reviewed in 2019 ([[knobel2019systematic]], p. 5, Table 4).

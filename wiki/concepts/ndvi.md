@@ -43,7 +43,7 @@ superseded_by: ""
 - Remote sensing still lacks the capability to detect subtle quality-related elements ([[knobel2019systematic]], p. 1).
 
 ## See also
-- [[green-space-quality-assessment]] · [[perceived-green-space-access]] · [[green-space-health-pathways]]
+- [[green-space-quality-assessment]] · [[perceived-green-space-access]] · [[green-space-health-pathways]] · [[tree-canopy-cover]]
 
 ## References
 - Knobel, P., Kondo, M., Maneja, R., Zhao, Y., Dadvand, P., & Schinasi, L. H. (2021). Associations of objective and perceived greenness measures with cardiovascular risk factors in Philadelphia, PA: A spatial analysis. *Environmental Research, 197*, Article 110990.

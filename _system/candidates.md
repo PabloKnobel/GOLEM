@@ -23,7 +23,7 @@ Concepts mentioned but not yet worth their own page (rule: own page at ≥5 ment
 | Embodiment (Krieger) | eco-social theory, social-to-biological transition | 3 | gudimindermann2023integrating, neufcourt2022assessing, ihen2026interim |
 | Social cohesion | neighborhood social cohesion | 5 | markevych2017exploring, adewuyi2023health, fernandeznunez2022gender, knobel2021quality, knobel2026beyond — promoted to [[social-cohesion]] |
 | Street-level greenery | green view index, Google Street View, Treepedia | 2 | markevych2017exploring, knobel2026beyond |
-| Tree canopy cover | tree cover, urban canopy | 2 | knobel2021associations, knobel2026beyond |
+| Tree canopy cover | tree cover, urban canopy | 11 | knobel2021associations, knobel2026beyond, + 5 concepts, 4 findings — promoted to [[tree-canopy-cover]] (exposure of knobel2021associations; count was stale; lint 2026-11-29) |
 | Effect modification by race/ethnicity | structural racism, residential segregation, redlining | 7+ | knobel2021associations, knobel2023socioeconomic, knobel2025social, knobel2026beyond, gudimindermann2023integrating, ihen2026interim, + my-work — reached 5; covered by [[differential-vulnerability]] (alias added, lint 2026-11-22) instead of a new page |
 | Effect modification by sex and age | sex differences, life stage susceptibility | 4 | wu2025air, fernandeznunez2022gender, knobel2025social, fernando2026association — sex/gender part promoted to [[sex-and-gender-effect-modification]] (subject of fernandeznunez2022gender) |
 | Multi-exposure / mixtures analysis | co-exposures, joint effects, quantile g-computation | 5 | wu2025air, hwang2025comprehensive, knobel2024association, knobel2025social, krasnov2026association — promoted to [[multi-exposure-analysis]] |

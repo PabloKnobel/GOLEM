@@ -24,7 +24,7 @@ superseded_by: ""
 
 ## Definition and measurement
 - Gradient boosting trained on 90% of the data with 10-fold cross-validation. The age gap is corrected for regression-to-the-mean bias. Accelerated and delayed groups are the top and bottom quartiles ([[hernandez2025exposome]], Methods).
-- Prediction accuracy in the full sample was modest: R² 0.26, r 0.51, RMSE 8.47 years (p. 3090).
+- Prediction accuracy in the full sample was modest: R² 0.26, r 0.51, RMSE 8.47 years ([[hernandez2025exposome]], p. 3090).
 - The paper defines the sign inconsistently (see [[hernandez2025exposome]]).
 
 ## Evidence

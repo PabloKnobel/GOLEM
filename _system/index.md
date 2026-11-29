@@ -49,6 +49,7 @@ when answering and updates it on every ingest. Grouped by type, alphabetical wit
 - [[green-space-use]] — concept — frequency and kind of visits to green spaces
 - [[life-course-approach]] — concept — timing, critical periods and accumulation of exposures
 - [[multi-exposure-analysis]] — concept — multi-exposure models and mixture methods (qGcomp)
+- [[tree-canopy-cover]] — concept — % area under tree crowns; separates trees from overall greenness
 - [[ndvi]] — concept — satellite greenness index; cannot capture quality
 - [[one-health]] — concept — linked human, animal and environmental health
 - [[perceived-green-space-access]] — concept — resident-reported access to usable green/outdoor space
