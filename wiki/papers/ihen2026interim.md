@@ -15,7 +15,7 @@ apa: "IHEN Consortium. (2026). Interim roadmap focused on exposome research in E
 fulltext: read
 fulltext_version: "PDF from Pablo's Obsidian inbox (file name dated 04_2026), pp. 1–71 read in full (reference lists skimmed)"
 metadata_checked: false
-metadata_source: ""
+metadata_source: "OpenAlex W7245729396 (year mismatch, unresolved)"
 design: "strategic research agenda / policy roadmap (expert consultation, policy-needs mapping, stakeholder survey); no primary data"
 population: ""
 setting: "Europe (EU policy focus, with LMIC and global notes)"
@@ -33,7 +33,7 @@ portals: ["[[exposome-research]]"]
 authored_by_pablo: false
 tags: [paper, report, grey-literature, roadmap, exposome, eu-policy]
 created: 2026-11-19
-updated: 2026-11-19
+updated: 2026-12-13
 last_verified: 2026-11-19
 confidence: medium
 generated: true
@@ -89,6 +89,8 @@ superseded_by: ""
 
 > [!todo]
 > Metadata not verified: CrossRef title search found no record, and OpenAlex was rate-limited on 2026-11-19. The year (2026) comes from the PDF file name ("04_2026"); no publication date or DOI is printed in the text read. The corporate author form "IHEN Consortium" is taken from the cover (p. 1). Pablo: add the URL or DOI if the roadmap is published online.
+>
+> Lint 2026-12-13: OpenAlex now has a record (W7245729396): same title, type report, no DOI, no authors listed, deposited in CORDIS (EC project 101137317) with publication date 2025-12-08, i.e. year 2025, not 2026. The PDF text read has no printed date, so it is unclear whether the "04_2026" file is a later version of the same deliverable. Year and citekey left unchanged until Pablo confirms (asked in digest 2026-12-13).
 
 > [!uncertain]
 > Internal inconsistency: the conclusion says "Building on the six strategic goals" (p. 67), but the roadmap defines five goals (G1–G5; p. 6, 11). The "over 80%" non-genetic share of the NCD burden (p. 6, 10) carries no citation at those points.
